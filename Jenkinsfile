@@ -3,7 +3,7 @@
       stages{
         stage('build') {
             steps{
-                echo "Building the application"
+                echo "Building the application,srikanth done some change"
                // sh "mvn package -Dskip.tests=true"
             }
         }
